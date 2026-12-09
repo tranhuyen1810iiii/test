@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NOVA Store - Mua sắm hiện đại</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <a class="brand" href="#" aria-label="NOVA Store">NOVA<span>.</span></a>
+      <nav class="nav" aria-label="Menu chính">
+        <a class="active" href="#shop">Cửa hàng</a>
+        <a href="#collections">Bộ sưu tập</a>
+        <a href="#sale">Khuyến mãi</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button" id="searchToggle" type="button" aria-label="Tìm kiếm">⌕</button>
+        <button class="cart-button" id="cartToggle" type="button" aria-label="Mở giỏ hàng">
+          <span>Giỏ hàng</span>
+          <strong id="cartCount">0</strong>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">BỘ SƯU TẬP MỚI · 2026</p>
+          <h1>Phong cách<br />thành <em>đặc trưng.</em></h1>
+          <p class="hero-description">Những thiết kế tinh giản, chất liệu bền bỉ và được chăm chút cho cuộc sống hàng ngày.</p>
+          <a class="primary-button" href="#shop">Mua sắm ngay <span>→</span></a>
+        </div>
+        <div class="hero-image">
+          <span class="hero-label">NEW DROP</span>
+          <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=85" alt="Bộ sưu tập thời trang mới" />
+        </div>
+      </section>
+
+      <section class="benefits" aria-label="Cam kết cửa hàng">
+        <div><strong>Miễn phí vận chuyển</strong><span>Cho đơn từ 500K</span></div>
+        <div><strong>Đổi trả dễ dàng</strong><span>Trong 30 ngày</span></div>
+        <div><strong>Thanh toán an toàn</strong><span>Bảo mật tuyệt đối</span></div>
+      </section>
+
+      <section class="shop" id="shop">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">SẢN PHẨM NỔI BẬT</p>
+            <h2>Xu hướng tuần này</h2>
+          </div>
+          <div class="search-wrap">
+            <input id="searchInput" type="search" placeholder="Tìm sản phẩm..." />
+          </div>
+        </div>
+
+        <div class="filters" id="filters">
+          <button class="filter active" type="button" data-category="Tất cả">Tất cả</button>
+          <button class="filter" type="button" data-category="Áo">Áo</button>
+          <button class="filter" type="button" data-category="Quần">Quần</button>
+          <button class="filter" type="button" data-category="Phụ kiện">Phụ kiện</button>
+          <button class="filter" type="button" data-category="Giày">Giày</button>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+      </section>
+    </main>
+
+    <aside class="cart-drawer" id="cartDrawer" aria-label="Giỏ hàng" aria-hidden="true">
+      <div class="cart-header">
+        <h2>Giỏ hàng <span id="drawerCount">(0)</span></h2>
+        <button id="cartClose" type="button" aria-label="Đóng giỏ hàng">×</button>
+      </div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-footer">
+        <div class="total-row"><span>Tạm tính</span><strong id="cartTotal">0đ</strong></div>
+        <button class="checkout-button" type="button">Thanh toán</button>
+      </div>
+    </aside>
+    <div class="overlay" id="overlay"></div>
+    <div class="toast" id="toast" role="status"></div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
