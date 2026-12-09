@@ -8,6 +8,15 @@ Tính năng:
 - Giao diện giỏ hàng dạng drawer
 - Tối ưu cho desktop và mobile
 
+## Năm website mẫu
+
+Truy cập `/websites/index.html` để xem thư viện:
+- Mỹ phẩm
+- Nhà hàng
+- Công nghệ
+- Bất động sản
+- Du lịch
+
 ## Chạy chương trình
 
 ```bash

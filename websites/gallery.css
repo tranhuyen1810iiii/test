@@ -1,0 +1,23 @@
+:root { font-family: Arial, sans-serif; color: #171816; background: #f4f2ed; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+.gallery { max-width: 1200px; margin: auto; padding: 40px 24px 70px; }
+.back { display: inline-block; margin-bottom: 50px; color: #171816; text-decoration: none; font-weight: 700; }
+.eyebrow { margin: 0 0 10px; color: #777; font-size: 12px; letter-spacing: 2px; }
+h1 { margin: 0 0 32px; font-size: clamp(36px, 6vw, 68px); letter-spacing: -4px; }
+.cards { display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; }
+.card { position: relative; grid-column: span 2; height: 340px; overflow: hidden; color: white; text-decoration: none; }
+.card:nth-child(4) { grid-column: 2 / span 2; }
+.card img { width: 100%; height: 100%; object-fit: cover; transition: .35s ease; }
+.card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 45%, rgba(0,0,0,.75)); }
+.card:hover img { transform: scale(1.04); }
+.card div { position: absolute; z-index: 2; left: 22px; right: 22px; bottom: 20px; display: flex; align-items: end; justify-content: space-between; }
+.card span { font-size: 11px; }
+.card strong { font-size: 24px; }
+@media (max-width: 700px) {
+  .gallery { padding-top: 24px; }
+  .back { margin-bottom: 32px; }
+  .cards { grid-template-columns: 1fr; }
+  .card, .card:nth-child(4) { grid-column: auto; height: 280px; }
+  h1 { letter-spacing: -2px; }
+}
